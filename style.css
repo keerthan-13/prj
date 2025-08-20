@@ -1,0 +1,42 @@
+
+        body{
+            background-image: linear-gradient(rgb(247, 164, 11),#ffff00);
+        }
+        .bb{
+            display: flex;
+            justify-content: space-between;
+            flex-direction: row;
+        }
+        .box1 img {
+            border-radius: 50%;
+            position: absolute;
+            right: 50px;
+            top: 50px;
+            box-shadow: 4px 4px 4px   black;
+        }
+        .h1{
+            color:darkolivegreen ;
+        }
+        .h2{
+            color: black;
+        }
+        .p{
+            font-style: italic;
+            font-weight:bolder;
+        }
+        button{
+            height: 30px;
+            width:80px;
+            background-color: greenyellow;
+            margin-top: 10px;
+        }
+        input,textarea{
+            border: none;
+            border-bottom: 2px solid black;
+            outline: none;
+            width: 250px;
+            font-size: 16px;
+            padding: 5px;
+            
+        }
+   
